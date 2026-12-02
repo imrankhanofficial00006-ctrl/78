@@ -1,0 +1,117 @@
+[
+  {
+    "nama": "AK",
+    "tipe": "Assault Rifle",
+    "info": "Damage tinggi, recoil cukup besar. Bagus ke liye jarak menengah."
+  },
+  {
+    "nama": "M4A1",
+    "tipe": "Assault Rifle",
+    "info": "Stabil, recoil rendah. Pilihan aman ke liye pemula."
+  },
+  {
+    "nama": "SCAR",
+    "tipe": "Assault Rifle",
+    "info": "Seimbang, akurat aur mudah dikontrol."
+  },
+  {
+    "nama": "Groza",
+    "tipe": "Assault Rifle",
+    "info": "Damage besar aur rate of fire tinggi, tapi biasanya sirf se airdrop."
+  },
+  {
+    "nama": "FAMAS",
+    "tipe": "Assault Rifle",
+    "info": "Mode burst, hemat peluru aur akurat."
+  },
+  {
+    "nama": "XM8",
+    "tipe": "Assault Rifle",
+    "info": "Rate of fire tinggi ke sath recoil mudah ditarik."
+  },
+  {
+    "nama": "MP40",
+    "tipe": "SMG",
+    "info": "Rate of fire bohat tinggi, magazen besar. Kuat ke liye jarak dekat."
+  },
+  {
+    "nama": "UMP",
+    "tipe": "SMG",
+    "info": "Seimbang ke liye jarak dekat sampai menengah."
+  },
+  {
+    "nama": "MP5",
+    "tipe": "SMG",
+    "info": "Stabil aur tez, cocok ke liye duel jarak dekat."
+  },
+  {
+    "nama": "Thompson",
+    "tipe": "SMG",
+    "info": "Damage per peluru besar, magazen cukup banyak."
+  },
+  {
+    "nama": "P90",
+    "tipe": "SMG",
+    "info": "Magazen bohat besar aur rate of fire tinggi."
+  },
+  {
+    "nama": "M1887",
+    "tipe": "Shotgun",
+    "info": "Damage bohat besar jarak dekat, tembakan terpisah per peluru."
+  },
+  {
+    "nama": "M1014",
+    "tipe": "Shotgun",
+    "info": "Semi-automatic, magazen zyada banyak se M1887."
+  },
+  {
+    "nama": "SPAS12",
+    "tipe": "Shotgun",
+    "info": "Shotgun pump-action ke sath damage tinggi jarak dekat."
+  },
+  {
+    "nama": "AWM",
+    "tipe": "Sniper",
+    "info": "Damage terbesar, sering mematikan mein satu tembakan ke kepala. Se airdrop."
+  },
+  {
+    "nama": "Kar98k",
+    "tipe": "Sniper",
+    "info": "Bolt-action, damage besar aur jangkauan jauh."
+  },
+  {
+    "nama": "M82B",
+    "tipe": "Sniper",
+    "info": "Sniper berat jo menembus armor, se airdrop."
+  },
+  {
+    "nama": "Woodpecker",
+    "tipe": "Marksman",
+    "info": "Semi-automatic ke sath damage besar aur jangkauan jauh."
+  },
+  {
+    "nama": "M14",
+    "tipe": "Marksman",
+    "info": "Damage tinggi, cocok ke liye jarak menengah-jauh."
+  },
+  {
+    "nama": "SVD",
+    "tipe": "Marksman",
+    "info": "Semi-automatic ke sath akurasi aur jangkauan baik."
+  },
+  {
+    "nama": "Desert Eagle",
+    "tipe": "Pistol",
+    "info": "Damage besar ke liye pistol, magazen kecil."
+  },
+  {
+    "nama": "M1873",
+    "tipe": "Pistol",
+    "info": "Pistol revolver ke sath damage kuat per tembakan."
+  },
+  {
+    "nama": "M60",
+    "tipe": "LMG",
+    "info": "Magazen bohat besar, cocok ke liye tekanan terus-menerus."
+  }
+]

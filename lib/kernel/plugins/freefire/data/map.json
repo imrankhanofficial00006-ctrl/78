@@ -1,0 +1,42 @@
+{
+  "Battle Royale": [
+    {
+      "nama": "Bermuda",
+      "info": "Map klasik pertama ke sath kota Peak, Factory, Clock Tower, aur Mill."
+    },
+    {
+      "nama": "Purgatory",
+      "info": "Pulau-pulau terpisah jo dihubungkan jembatan, ukuran zyada kecil."
+    },
+    {
+      "nama": "Kalahari",
+      "info": "Map gurun ke sath area terbuka luas aur banyak kendaraan."
+    },
+    {
+      "nama": "Alpine",
+      "info": "Map bersalju ke sath tempat tinggi aur lembah."
+    },
+    {
+      "nama": "NeXTerra",
+      "info": "Map futuristik ke sath area teknologi."
+    },
+    {
+      "nama": "Solara",
+      "info": "Map bertema kota aur lahan terbuka bersuasana hangat."
+    }
+  ],
+  "Clash Squad": [
+    {
+      "nama": "Factory",
+      "info": "Arena kecil mein pabrik, duel tez jarak dekat."
+    },
+    {
+      "nama": "Bimasakti Strip",
+      "info": "Arena bertema kota malam ke sath banyak sudut aur perlindungan."
+    },
+    {
+      "nama": "Mars Electric",
+      "info": "Arena bertema listrik aur teknologi."
+    }
+  ]
+}

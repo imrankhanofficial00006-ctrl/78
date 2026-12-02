@@ -1,0 +1,50 @@
+[
+  {
+    "nama": "Flicker",
+    "info": "Teleport jarak pendek ke liye kabur ya menyerang."
+  },
+  {
+    "nama": "Sprint",
+    "info": "Add kar raha kecepatan gerak sementara."
+  },
+  {
+    "nama": "Purify",
+    "info": "Delete kar raha efek buruk aur kebal crowd control sesaat."
+  },
+  {
+    "nama": "Execute",
+    "info": "Memberi damage murni besar ke musuh jo HP-nya rendah."
+  },
+  {
+    "nama": "Retribution",
+    "info": "Wajib ke liye jungler, mengambil monster ke sath tez."
+  },
+  {
+    "nama": "Revitalize",
+    "info": "Memulihkan HP aur memberi shield par tim."
+  },
+  {
+    "nama": "Petrify",
+    "info": "Memberi stun par musuh di sekitar."
+  },
+  {
+    "nama": "Vengeance",
+    "info": "Mengembalikan damage ke musuh aur mengurangi damage diterima."
+  },
+  {
+    "nama": "Arrival",
+    "info": "Teleport ke menara ya area tertentu."
+  },
+  {
+    "nama": "Aegis",
+    "info": "Memberi shield sementara."
+  },
+  {
+    "nama": "Inspire",
+    "info": "Add kar raha kecepatan serang aur memulihkan HP waqt istemal hota hai."
+  },
+  {
+    "nama": "Flameshot",
+    "info": "Melontarkan serangan jarak jauh jo mendorong musuh."
+  }
+]

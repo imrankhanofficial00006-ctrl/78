@@ -1,0 +1,22 @@
+[
+  {
+    "nama": "Broadblade",
+    "info": "Pedang lebar jo berat, serangan kuat aur jangkauan luas."
+  },
+  {
+    "nama": "Sword",
+    "info": "Pedang tez ke sath kombo serangan lincah."
+  },
+  {
+    "nama": "Pistols",
+    "info": "Dua pistol ke liye serangan jarak jauh jo tez."
+  },
+  {
+    "nama": "Gauntlets",
+    "info": "Sarung tangan ke liye pertarungan jarak dekat jo agresif."
+  },
+  {
+    "nama": "Rectifier",
+    "info": "Alat penyalur taqat ke liye serangan jarak jauh aur dukungan."
+  }
+]

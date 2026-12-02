@@ -1,0 +1,186 @@
+{
+  "order": [
+    "info",
+    "profil",
+    "ai",
+    "downloader",
+    "movies",
+    "rich",
+    "search",
+    "stalker",
+    "sticker",
+    "image",
+    "maker",
+    "anime",
+    "audio",
+    "video",
+    "tools",
+    "fun",
+    "game",
+    "rpg",
+    "islam",
+    "group",
+    "channel",
+    "premium",
+    "broadcast",
+    "owner",
+    "nsfw"
+  ],
+  "meta": {
+    "info": {
+      "icon": "ℹ️",
+      "label": "INFO",
+      "desc": "Bot ki maloomat, ping, status aur madad"
+    },
+    "profil": {
+      "icon": "👤",
+      "label": "PROFILE",
+      "desc": "Level, energy, registration aur salgirah"
+    },
+    "ai": {
+      "icon": "🤖",
+      "label": "AI",
+      "desc": "Chatbot, AI tasveerein, awaz aur characters"
+    },
+    "downloader": {
+      "icon": "📥",
+      "label": "DOWNLOADER",
+      "desc": "Mukhtalif platforms se videos, gane aur tasveerein Download karein"
+    },
+    "search": {
+      "icon": "🔎",
+      "label": "TALASH",
+      "desc": "Gane, tasveerein, khabrein, wiki aur bohat kuch talash karein"
+    },
+    "stalker": {
+      "icon": "🕵️",
+      "label": "STALKER",
+      "desc": "Social media profiles aur public accounts dekhein"
+    },
+    "sticker": {
+      "icon": "🎨",
+      "label": "STICKERS",
+      "desc": "Photos, videos aur text se stickers banayein aur edit karein"
+    },
+    "image": {
+      "icon": "🖼️",
+      "label": "TASVEEREIN",
+      "desc": "Photo editing, effects, cards aur canvas"
+    },
+    "maker": {
+      "icon": "🛠️",
+      "label": "MAKER",
+      "desc": "Logo, 3D text, effects aur ephoto makers"
+    },
+    "anime": {
+      "icon": "🌸",
+      "label": "ANIME",
+      "desc": "Anime ki tasveerein, maloomat aur tafreeh"
+    },
+    "audio": {
+      "icon": "🎧",
+      "label": "AUDIO",
+      "desc": "Sound effects, TTS aur music"
+    },
+    "video": {
+      "icon": "🎬",
+      "label": "VIDEO",
+      "desc": "Videos ko cut, reverse, loop aur edit karein"
+    },
+    "tools": {
+      "icon": "🧰",
+      "label": "TOOLS",
+      "desc": "Rozmarra ke mufeed utility tools"
+    },
+    "fun": {
+      "icon": "🎉",
+      "label": "TAFREEH",
+      "desc": "Tafreeh, paheliyan aur lateefay"
+    },
+    "game": {
+      "icon": "🎮",
+      "label": "GAME",
+      "desc": "Mazedar games khelein aur leaderboard par upar jayein"
+    },
+    "rpg": {
+      "icon": "⚔️",
+      "label": "RPG",
+      "desc": "Adventure, jobs, economy aur clans"
+    },
+    "islam": {
+      "icon": "🕌",
+      "label": "ISLAMI",
+      "desc": "Quran, duain, namaz ke auqat aur qibla"
+    },
+    "group": {
+      "icon": "👥",
+      "label": "GROUP",
+      "desc": "Group moderation aur settings"
+    },
+    "channel": {
+      "icon": "📢",
+      "label": "CHANNELS",
+      "desc": "WhatsApp Channels par post aur manage karein"
+    },
+    "premium": {
+      "icon": "💎",
+      "label": "PREMIUM",
+      "desc": "Sirf premium users ke liye khas features"
+    },
+    "broadcast": {
+      "icon": "📡",
+      "label": "BROADCAST",
+      "desc": "Bohat se groups aur contacts ko paigham bhejein"
+    },
+    "owner": {
+      "icon": "👑",
+      "label": "OWNER",
+      "desc": "Bot ka mukammal control, sirf owner ke liye"
+    },
+    "rich": {
+      "icon": "✦",
+      "label": "RICH",
+      "desc": "Interactive rich HTML cards aur apps"
+    },
+    "nsfw": {
+      "icon": "🔞",
+      "label": "NSFW 18+",
+      "desc": "Sirf 18+ adult commands, anime NSFW art aur spicy games"
+    },
+    "movies": {
+      "title": "Movies",
+      "emoji": "🎬",
+      "desc": "7StarHD Movie Search, 480p/720p/1080p Download Links, Latest Uploads & Trailers"
+    }
+  },
+  "alias": {
+    "download": "downloader",
+    "downloads": "downloader",
+    "canvas": "image",
+    "ephoto": "maker",
+    "colorgrade": "maker",
+    "tts": "audio",
+    "music": "audio",
+    "media": "audio",
+    "doc": "dokumen",
+    "islamic": "islam",
+    "religi": "islam",
+    "random": "fun",
+    "clan": "rpg",
+    "economy": "rpg",
+    "xp": "rpg",
+    "store_autoorder": "store",
+    "main": "info",
+    "ui": "info",
+    "user": "profil",
+    "internet": "tools",
+    "database": "owner",
+    "testing": "owner",
+    "test": "owner",
+    "💬 protocol & socket router": "tools",
+    "lainnya": "tools",
+    "custom": "tools",
+    "18+": "nsfw",
+    "adult": "nsfw"
+  }
+}

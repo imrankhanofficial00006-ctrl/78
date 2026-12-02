@@ -1,0 +1,242 @@
+[
+  {
+    "nama": "Sharpness",
+    "maks": 5,
+    "untuk": "Pedang dan kapak",
+    "info": "Add kar raha damage serangan."
+  },
+  {
+    "nama": "Smite",
+    "maks": 5,
+    "untuk": "Pedang dan kapak",
+    "info": "Add kar raha damage ke mob undead."
+  },
+  {
+    "nama": "Bane of Arthropods",
+    "maks": 5,
+    "untuk": "Pedang dan kapak",
+    "info": "Add kar raha damage ke laba-laba aur serangga."
+  },
+  {
+    "nama": "Knockback",
+    "maks": 2,
+    "untuk": "Pedang",
+    "info": "Melempar musuh zyada jauh."
+  },
+  {
+    "nama": "Fire Aspect",
+    "maks": 2,
+    "untuk": "Pedang",
+    "info": "Membakar musuh jo dipukul."
+  },
+  {
+    "nama": "Looting",
+    "maks": 3,
+    "untuk": "Pedang",
+    "info": "Add kar raha drop item se mob."
+  },
+  {
+    "nama": "Sweeping Edge",
+    "maks": 3,
+    "untuk": "Pedang (Java)",
+    "info": "Add kar raha damage serangan sapuan."
+  },
+  {
+    "nama": "Efficiency",
+    "maks": 5,
+    "untuk": "Alat",
+    "info": "Add kar raha kecepatan menambang."
+  },
+  {
+    "nama": "Silk Touch",
+    "maks": 1,
+    "untuk": "Alat",
+    "info": "Mengambil blok utuh seperti ore, kaca, aur rumput."
+  },
+  {
+    "nama": "Fortune",
+    "maks": 3,
+    "untuk": "Pickaxe, sekop, kapak, cangkul",
+    "info": "Add kar raha jumlah drop se ore tertentu."
+  },
+  {
+    "nama": "Unbreaking",
+    "maks": 3,
+    "untuk": "Alat, senjata, armor",
+    "info": "Mengurangi kerusakan durabilitas."
+  },
+  {
+    "nama": "Mending",
+    "maks": 1,
+    "untuk": "Hampir semua",
+    "info": "Memperbaiki durabilitas memakai XP. Nahi sakta hai digabung ke sath Infinity."
+  },
+  {
+    "nama": "Protection",
+    "maks": 4,
+    "untuk": "Armor",
+    "info": "Mengurangi damage umum."
+  },
+  {
+    "nama": "Fire Protection",
+    "maks": 4,
+    "untuk": "Armor",
+    "info": "Mengurangi damage api aur waqt terbakar."
+  },
+  {
+    "nama": "Blast Protection",
+    "maks": 4,
+    "untuk": "Armor",
+    "info": "Mengurangi damage ledakan."
+  },
+  {
+    "nama": "Projectile Protection",
+    "maks": 4,
+    "untuk": "Armor",
+    "info": "Mengurangi damage proyektil."
+  },
+  {
+    "nama": "Feather Falling",
+    "maks": 4,
+    "untuk": "Sepatu",
+    "info": "Mengurangi damage jatuh."
+  },
+  {
+    "nama": "Respiration",
+    "maks": 3,
+    "untuk": "Helm",
+    "info": "Memperpanjang waqt napas di air."
+  },
+  {
+    "nama": "Aqua Affinity",
+    "maks": 1,
+    "untuk": "Helm",
+    "info": "Menambang di bawah air zyada tez."
+  },
+  {
+    "nama": "Thorns",
+    "maks": 3,
+    "untuk": "Armor",
+    "info": "Memantulkan damage ke penyerang."
+  },
+  {
+    "nama": "Depth Strider",
+    "maks": 3,
+    "untuk": "Sepatu",
+    "info": "Bergerak zyada tez di air."
+  },
+  {
+    "nama": "Frost Walker",
+    "maks": 2,
+    "untuk": "Sepatu",
+    "info": "Mengubah air menjadi es waqt berjalan."
+  },
+  {
+    "nama": "Soul Speed",
+    "maks": 3,
+    "untuk": "Sepatu",
+    "info": "Bergerak zyada tez di soul sand."
+  },
+  {
+    "nama": "Swift Sneak",
+    "maks": 3,
+    "untuk": "Legging",
+    "info": "Bergerak zyada tez waqt menyelinap."
+  },
+  {
+    "nama": "Power",
+    "maks": 5,
+    "untuk": "Bow",
+    "info": "Add kar raha damage panah."
+  },
+  {
+    "nama": "Punch",
+    "maks": 2,
+    "untuk": "Bow",
+    "info": "Mendorong musuh zyada jauh."
+  },
+  {
+    "nama": "Flame",
+    "maks": 1,
+    "untuk": "Bow",
+    "info": "Panah membakar musuh."
+  },
+  {
+    "nama": "Infinity",
+    "maks": 1,
+    "untuk": "Bow",
+    "info": "Panah nahi khatam. Nahi sakta hai digabung ke sath Mending."
+  },
+  {
+    "nama": "Loyalty",
+    "maks": 3,
+    "untuk": "Trident",
+    "info": "Trident wapis baad dilempar."
+  },
+  {
+    "nama": "Riptide",
+    "maks": 3,
+    "untuk": "Trident",
+    "info": "Meluncurkan pemain waqt basah."
+  },
+  {
+    "nama": "Channeling",
+    "maks": 1,
+    "untuk": "Trident",
+    "info": "Menyambar petir waqt hujan badai."
+  },
+  {
+    "nama": "Impaling",
+    "maks": 5,
+    "untuk": "Trident",
+    "info": "Add kar raha damage ke mob air."
+  },
+  {
+    "nama": "Multishot",
+    "maks": 1,
+    "untuk": "Crossbow",
+    "info": "Menembak tiga panah sekaligus."
+  },
+  {
+    "nama": "Piercing",
+    "maks": 4,
+    "untuk": "Crossbow",
+    "info": "Panah menembus beberapa musuh."
+  },
+  {
+    "nama": "Quick Charge",
+    "maks": 3,
+    "untuk": "Crossbow",
+    "info": "Memuat panah zyada tez."
+  },
+  {
+    "nama": "Luck of the Sea",
+    "maks": 3,
+    "untuk": "Fishing rod",
+    "info": "Add kar raha peluang harta karun waqt memancing."
+  },
+  {
+    "nama": "Lure",
+    "maks": 3,
+    "untuk": "Fishing rod",
+    "info": "Ikan menggigit zyada tez."
+  },
+  {
+    "nama": "Breach",
+    "maks": 4,
+    "untuk": "Mace",
+    "info": "Mengabaikan sebagian armor musuh."
+  },
+  {
+    "nama": "Density",
+    "maks": 5,
+    "untuk": "Mace",
+    "info": "Add kar raha damage jatuh par mace."
+  },
+  {
+    "nama": "Wind Burst",
+    "maks": 3,
+    "untuk": "Mace",
+    "info": "Memantulkan pemain ke atas baad menghantam."
+  }
+]

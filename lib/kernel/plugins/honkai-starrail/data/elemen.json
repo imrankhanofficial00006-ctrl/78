@@ -1,0 +1,37 @@
+[
+  {
+    "nama": "Physical",
+    "efek": "Bleed",
+    "info": "Menyebabkan luka jo memberi damage berkelanjutan sesuai HP musuh."
+  },
+  {
+    "nama": "Fire",
+    "efek": "Burn",
+    "info": "Membakar musuh aur memberi damage berkelanjutan."
+  },
+  {
+    "nama": "Ice",
+    "efek": "Freeze",
+    "info": "Membekukan musuh sehingga nahi sakta hai bergerak sementara."
+  },
+  {
+    "nama": "Lightning",
+    "efek": "Shock",
+    "info": "Menyengat musuh aur memberi damage berkelanjutan."
+  },
+  {
+    "nama": "Wind",
+    "efek": "Wind Shear",
+    "info": "Memberi damage berkelanjutan jo menumpuk."
+  },
+  {
+    "nama": "Quantum",
+    "efek": "Entanglement",
+    "info": "Bana raha musuh terjerat aur add kar raha damage waqt diserang."
+  },
+  {
+    "nama": "Imaginary",
+    "efek": "Imprisonment",
+    "info": "Memenjarakan musuh sehingga giliran aur kecepatannya turun."
+  }
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "nama": "Ascent",
+    "site": "2 bomb site",
+    "info": "Map ke sath pintu jo sakta hai ditutup oleh pemain di tengah."
+  },
+  {
+    "nama": "Bind",
+    "site": "2 bomb site",
+    "info": "Map ke sath teleportasi satu arah antar area."
+  },
+  {
+    "nama": "Haven",
+    "site": "3 bomb site",
+    "info": "Map unik ke sath tiga bomb site."
+  },
+  {
+    "nama": "Split",
+    "site": "2 bomb site",
+    "info": "Map ke sath tali panjat aur area tengah jo vertikal."
+  },
+  {
+    "nama": "Icebox",
+    "site": "2 bomb site",
+    "info": "Map bersalju ke sath banyak tali vertikal aur sudut sempit."
+  },
+  {
+    "nama": "Breeze",
+    "site": "2 bomb site",
+    "info": "Map tropis ke sath area terbuka luas aur jarak pandang jauh."
+  },
+  {
+    "nama": "Fracture",
+    "site": "2 bomb site",
+    "info": "Penyerang muncul di dua sisi map."
+  },
+  {
+    "nama": "Pearl",
+    "site": "2 bomb site",
+    "info": "Map bawah laut ke sath tata letak simetris."
+  },
+  {
+    "nama": "Lotus",
+    "site": "3 bomb site",
+    "info": "Map ke sath tiga site, pintu putar, aur dinding jo sakta hai dihancurkan."
+  },
+  {
+    "nama": "Sunset",
+    "site": "2 bomb site",
+    "info": "Map bernuansa kota pantai ke sath jalur tengah ramai."
+  },
+  {
+    "nama": "Abyss",
+    "site": "2 bomb site",
+    "info": "Map ke sath sisi baghair pagar, sakta hai jatuh se tepi."
+  }
+]

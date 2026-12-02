@@ -1,0 +1,176 @@
+[
+  {
+    "nama": "Alok",
+    "jenis": "Aktif",
+    "skill": "Drop the Beat",
+    "info": "Bana raha aura jo add kar raha kecepatan gerak aur memulihkan HP di sekitarnya."
+  },
+  {
+    "nama": "Chrono",
+    "jenis": "Aktif",
+    "skill": "Time Turner",
+    "info": "Bana raha medan pelindung jo menahan damage musuh aur add kar raha kecepatan gerak."
+  },
+  {
+    "nama": "K",
+    "jenis": "Aktif",
+    "skill": "Master of All",
+    "info": "Mode Jiu-Jitsu mengubah EP jadi HP, mode Psychology memulihkan EP khud-ba-khud."
+  },
+  {
+    "nama": "Moco",
+    "jenis": "Pasif",
+    "skill": "Hacker's Eye",
+    "info": "Menandai musuh jo aap tembak sehingga posisinya terlihat oleh tim."
+  },
+  {
+    "nama": "Jota",
+    "jenis": "Pasif",
+    "skill": "Sustained Raids",
+    "info": "Memulihkan HP baad menjatuhkan musuh memakai SMG ya shotgun."
+  },
+  {
+    "nama": "Hayato",
+    "jenis": "Pasif",
+    "skill": "Bushido",
+    "info": "Makin rendah HP maksimal, makin besar penetrasi armor musuh."
+  },
+  {
+    "nama": "Wukong",
+    "jenis": "Aktif",
+    "skill": "Camouflage",
+    "info": "Menyamar menjadi semak sehingga sulit terlihat musuh."
+  },
+  {
+    "nama": "Skyler",
+    "jenis": "Aktif",
+    "skill": "Riptide Rhythm",
+    "info": "Gelombang awaz menghancurkan Gloo Wall musuh aur memberi Gloo Wall naya."
+  },
+  {
+    "nama": "Laura",
+    "jenis": "Pasif",
+    "skill": "Sharp Shooter",
+    "info": "Akurasi zyada baik waqt membidik ke sath scope."
+  },
+  {
+    "nama": "Miguel",
+    "jenis": "Pasif",
+    "skill": "Crazy Slayer",
+    "info": "Mendapat EP har menjatuhkan musuh."
+  },
+  {
+    "nama": "Dimitri",
+    "jenis": "Aktif",
+    "skill": "Healing Heartbeat",
+    "info": "Zona penyembuh HP jo bhi sakta hai membangkitkan diri sendiri waqt knock."
+  },
+  {
+    "nama": "Maxim",
+    "jenis": "Pasif",
+    "skill": "Gluttony",
+    "info": "Memakai item penyembuh zyada tez."
+  },
+  {
+    "nama": "Steffie",
+    "jenis": "Aktif",
+    "skill": "Painted Refuge",
+    "info": "Graffiti jo mengurangi damage ledakan aur memulihkan HP."
+  },
+  {
+    "nama": "Luqueta",
+    "jenis": "Pasif",
+    "skill": "Hat Trick",
+    "info": "Add kar raha HP maksimal har menjatuhkan musuh."
+  },
+  {
+    "nama": "Andrew",
+    "jenis": "Pasif",
+    "skill": "Armor Specialist",
+    "info": "Rompi aur helm zyada awet."
+  },
+  {
+    "nama": "Olivia",
+    "jenis": "Pasif",
+    "skill": "Healing Touch",
+    "info": "Penyembuhan ke liye rekan setim zyada besar."
+  },
+  {
+    "nama": "Rafael",
+    "jenis": "Pasif",
+    "skill": "Dead Silent",
+    "info": "Tembakan sniper aur marksman senyap serta baghair jejak peluru."
+  },
+  {
+    "nama": "Shirou",
+    "jenis": "Pasif",
+    "skill": "Damage Delivered",
+    "info": "Menandai musuh jo menembakmu."
+  },
+  {
+    "nama": "Paloma",
+    "jenis": "Pasif",
+    "skill": "Arms Dealer",
+    "info": "Sakta hai membawa amunisi AR zyada banyak."
+  },
+  {
+    "nama": "Kla",
+    "jenis": "Pasif",
+    "skill": "Muay Thai",
+    "info": "Damage tinju zyada besar."
+  },
+  {
+    "nama": "Nikita",
+    "jenis": "Pasif",
+    "skill": "Firearm Expert",
+    "info": "Reload SMG zyada tez."
+  },
+  {
+    "nama": "Misha",
+    "jenis": "Pasif",
+    "skill": "Afterburner",
+    "info": "Kendaraan melaju zyada kencang."
+  },
+  {
+    "nama": "Caroline",
+    "jenis": "Pasif",
+    "skill": "Agility",
+    "info": "Bergerak zyada tez waqt memegang shotgun."
+  },
+  {
+    "nama": "A124",
+    "jenis": "Aktif",
+    "skill": "Thrill of Battle",
+    "info": "Mengubah EP menjadi HP."
+  },
+  {
+    "nama": "Kenta",
+    "jenis": "Aktif",
+    "skill": "Swordsman's Soul",
+    "info": "Menahan serangan jo datang se depan."
+  },
+  {
+    "nama": "Clu",
+    "jenis": "Aktif",
+    "skill": "Tracking Trail",
+    "info": "Memperlihatkan jejak musuh di sekitar."
+  },
+  {
+    "nama": "Kapella",
+    "jenis": "Pasif",
+    "skill": "Healing Song",
+    "info": "Meningkatkan efek penyembuhan tim aur mengurangi damage waqt rekan knock."
+  },
+  {
+    "nama": "Xayne",
+    "jenis": "Aktif",
+    "skill": "Xtreme Encounter",
+    "info": "Menaikkan damage aur kecepatan sementara, bhi zyada tez merusak Gloo Wall."
+  },
+  {
+    "nama": "Kelly",
+    "jenis": "Pasif",
+    "skill": "Dash",
+    "info": "Kecepatan sprint zyada tinggi."
+  }
+]

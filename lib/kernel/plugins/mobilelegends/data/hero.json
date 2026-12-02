@@ -1,0 +1,308 @@
+[
+  {
+    "nama": "Layla",
+    "role": "Marksman",
+    "lane": "Gold Lane",
+    "info": "Jarak serangan bohat jauh, lemah di awal tapi kuat di late game."
+  },
+  {
+    "nama": "Miya",
+    "role": "Marksman",
+    "lane": "Gold Lane",
+    "info": "Marksman dasar ke sath serangan tez aur kemampuan menghilang se target."
+  },
+  {
+    "nama": "Claude",
+    "role": "Marksman",
+    "lane": "Gold Lane",
+    "info": "Marksman ke sath mobilitas aur damage beruntun, kuat waqt bersama klon."
+  },
+  {
+    "nama": "Granger",
+    "role": "Marksman",
+    "lane": "Gold Lane",
+    "info": "Marksman burst ke sath peluru jarak jauh aur damage besar."
+  },
+  {
+    "nama": "Beatrix",
+    "role": "Marksman",
+    "lane": "Gold Lane",
+    "info": "Sakta hai berganti-badlein senjata ke sath jangkauan aur gaya tembak berbeda."
+  },
+  {
+    "nama": "Brody",
+    "role": "Marksman",
+    "lane": "Gold Lane",
+    "info": "Marksman ke sath burst aur kontrol dekat, kuat di jarak ho raha."
+  },
+  {
+    "nama": "Bruno",
+    "role": "Marksman",
+    "lane": "Gold Lane",
+    "info": "Marksman ke sath damage serangan dasar bohat besar."
+  },
+  {
+    "nama": "Wanwan",
+    "role": "Marksman",
+    "lane": "Gold Lane",
+    "info": "Marksman gesit ke sath banyak serangan beruntun, butuh penguasaan mekanik."
+  },
+  {
+    "nama": "Lesley",
+    "role": "Marksman",
+    "lane": "Gold Lane",
+    "info": "Sniper ke sath burst besar, rapuh agar terdekat."
+  },
+  {
+    "nama": "Karrie",
+    "role": "Marksman",
+    "lane": "Gold Lane",
+    "info": "Marksman jo kuat melawan tank ke sath damage persentase HP."
+  },
+  {
+    "nama": "Yi Sun-shin",
+    "role": "Marksman/Assassin",
+    "lane": "Jungle",
+    "info": "Marksman jungle ke sath mobilitas tinggi aur damage jarak jauh."
+  },
+  {
+    "nama": "Alucard",
+    "role": "Fighter/Assassin",
+    "lane": "EXP Lane/Jungle",
+    "info": "Lifesteal kuat, bagus ke liye membuntuti aur bertahan purana."
+  },
+  {
+    "nama": "Zilong",
+    "role": "Fighter/Assassin",
+    "lane": "EXP Lane/Jungle",
+    "info": "Rush tez ke musuh, damage serangan dasar kuat."
+  },
+  {
+    "nama": "Balmond",
+    "role": "Fighter",
+    "lane": "EXP Lane/Jungle",
+    "info": "Damage area besar aur tahan banting, mudah dimainkan."
+  },
+  {
+    "nama": "Chou",
+    "role": "Fighter",
+    "lane": "EXP Lane",
+    "info": "Banyak crowd control aur mobilitas, tapi butuh penguasaan skill."
+  },
+  {
+    "nama": "Paquito",
+    "role": "Fighter",
+    "lane": "EXP Lane",
+    "info": "Fighter agresif ke sath kombo pukulan beruntun."
+  },
+  {
+    "nama": "Yu Zhong",
+    "role": "Fighter",
+    "lane": "EXP Lane",
+    "info": "Tahan banting ke sath damage area jo kuat, sakta hai berubah wujud naga."
+  },
+  {
+    "nama": "Esmeralda",
+    "role": "Mage/Tank",
+    "lane": "EXP Lane",
+    "info": "Menyerap shield aur punya sustain kuat, tahan purana di lane."
+  },
+  {
+    "nama": "Silvanna",
+    "role": "Fighter/Mage",
+    "lane": "EXP Lane",
+    "info": "Kombinasi crowd control aur burst jarak dekat."
+  },
+  {
+    "nama": "Tigreal",
+    "role": "Tank",
+    "lane": "Roam",
+    "info": "Tank klasik, crowd control area jo kuat ke liye memulai teamfight."
+  },
+  {
+    "nama": "Franco",
+    "role": "Tank",
+    "lane": "Roam",
+    "info": "Hook jarak jauh ke liye menarik musuh ke tim."
+  },
+  {
+    "nama": "Akai",
+    "role": "Tank/Fighter",
+    "lane": "Roam",
+    "info": "Tank ke sath crowd control area aur mobilitas."
+  },
+  {
+    "nama": "Johnson",
+    "role": "Tank",
+    "lane": "Roam",
+    "info": "Tank ke sath mobil jo sakta hai menabrak aur memberi crowd control."
+  },
+  {
+    "nama": "Atlas",
+    "role": "Tank",
+    "lane": "Roam",
+    "info": "Tank ke sath crowd control luas aur inisiasi kuat."
+  },
+  {
+    "nama": "Khufra",
+    "role": "Tank",
+    "lane": "Roam",
+    "info": "Tank anti mobilitas, mengunci musuh jo suka melompat."
+  },
+  {
+    "nama": "Grock",
+    "role": "Tank",
+    "lane": "Roam/EXP Lane",
+    "info": "Tank ke sath dinding jo mengurung musuh aur damage besar."
+  },
+  {
+    "nama": "Estes",
+    "role": "Support",
+    "lane": "Roam",
+    "info": "Penyembuh bunyadi jo bohat membantu tim bertahan."
+  },
+  {
+    "nama": "Angela",
+    "role": "Support",
+    "lane": "Roam",
+    "info": "Menempel ke rekan ke liye memberi heal aur buff."
+  },
+  {
+    "nama": "Rafaela",
+    "role": "Support",
+    "lane": "Roam",
+    "info": "Support heal ke sath crowd control aur kecepatan."
+  },
+  {
+    "nama": "Diggie",
+    "role": "Support",
+    "lane": "Roam",
+    "info": "Support ke sath pembersihan efek buruk aur crowd control."
+  },
+  {
+    "nama": "Mathilda",
+    "role": "Support/Assassin",
+    "lane": "Roam",
+    "info": "Support ke sath percepatan aur serangan menyerang se belakang."
+  },
+  {
+    "nama": "Floryn",
+    "role": "Support",
+    "lane": "Roam",
+    "info": "Heal se jauh ke liye tim di tamam map."
+  },
+  {
+    "nama": "Eudora",
+    "role": "Mage",
+    "lane": "Mid Lane",
+    "info": "Burst bohat besar lewat sengatan listrik, rapuh."
+  },
+  {
+    "nama": "Aurora",
+    "role": "Mage",
+    "lane": "Mid Lane",
+    "info": "Mage ke sath crowd control es aur burst area."
+  },
+  {
+    "nama": "Kagura",
+    "role": "Mage",
+    "lane": "Mid Lane",
+    "info": "Mage ke sath payung aur burst, mobilitas tinggi."
+  },
+  {
+    "nama": "Lunox",
+    "role": "Mage",
+    "lane": "Mid Lane",
+    "info": "Sakta hai berganti mode cahaya aur kegelapan, damage tinggi."
+  },
+  {
+    "nama": "Pharsa",
+    "role": "Mage",
+    "lane": "Mid Lane",
+    "info": "Mage jarak jauh ke sath serangan area besar."
+  },
+  {
+    "nama": "Vale",
+    "role": "Mage",
+    "lane": "Mid Lane",
+    "info": "Mage ke sath kontrol area angin aur damage kuat."
+  },
+  {
+    "nama": "Cecilion",
+    "role": "Mage",
+    "lane": "Mid Lane",
+    "info": "Mage jo makin kuat seiring kill aur damage besar."
+  },
+  {
+    "nama": "Harith",
+    "role": "Mage/Assassin",
+    "lane": "Mid Lane",
+    "info": "Mage lincah ke sath kecepatan aur burst jarak dekat."
+  },
+  {
+    "nama": "Valentina",
+    "role": "Mage",
+    "lane": "Mid Lane",
+    "info": "Sakta hai meniru skill ultimate musuh."
+  },
+  {
+    "nama": "Xavier",
+    "role": "Mage",
+    "lane": "Mid Lane",
+    "info": "Mage ke sath serangan jauh aur kontrol area luas."
+  },
+  {
+    "nama": "Gusion",
+    "role": "Assassin",
+    "lane": "Jungle",
+    "info": "Assassin burst ke sath dagger jo sakta hai dilempar."
+  },
+  {
+    "nama": "Lancelot",
+    "role": "Assassin",
+    "lane": "Jungle",
+    "info": "Assassin gesit ke sath banyak skill dasar jo kebal serangan."
+  },
+  {
+    "nama": "Fanny",
+    "role": "Assassin",
+    "lane": "Jungle",
+    "info": "Assassin tersulit ke sath kabel ke liye melompat di map."
+  },
+  {
+    "nama": "Hayabusa",
+    "role": "Assassin",
+    "lane": "Jungle",
+    "info": "Assassin ke sath bayangan, kuat menyerang se belakang."
+  },
+  {
+    "nama": "Ling",
+    "role": "Assassin",
+    "lane": "Jungle",
+    "info": "Assassin jo bergerak di dinding aur kuat memburu musuh."
+  },
+  {
+    "nama": "Natalia",
+    "role": "Assassin",
+    "lane": "Jungle",
+    "info": "Assassin jo sakta hai menyembunyikan diri aur kuat menyerang senyap."
+  },
+  {
+    "nama": "Saber",
+    "role": "Assassin",
+    "lane": "Jungle",
+    "info": "Assassin one-shot ke sath pedang aur crowd control tertentu."
+  },
+  {
+    "nama": "Karina",
+    "role": "Assassin",
+    "lane": "Jungle",
+    "info": "Assassin ke sath burst tinggi aur kemampuan menyapu musuh."
+  },
+  {
+    "nama": "Selena",
+    "role": "Assassin/Mage",
+    "lane": "Mid Lane/Jungle",
+    "info": "Sakta hai berubah jadi macan kumbang, crowd control kuat."
+  }
+]

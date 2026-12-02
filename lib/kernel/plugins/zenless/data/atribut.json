@@ -1,0 +1,32 @@
+[
+  {
+    "nama": "Physical",
+    "anomali": "Assault",
+    "info": "Atribut serangan fisik langsung."
+  },
+  {
+    "nama": "Fire",
+    "anomali": "Burn",
+    "info": "Memberi damage berkelanjutan (bakar)."
+  },
+  {
+    "nama": "Ice",
+    "anomali": "Shatter",
+    "info": "Memperlambat musuh aur sakta hai menghancurkan lewat ledakan es."
+  },
+  {
+    "nama": "Electric",
+    "anomali": "Shock",
+    "info": "Menyebabkan sengatan jo add kar raha damage tim."
+  },
+  {
+    "nama": "Ether",
+    "anomali": "Corruption",
+    "info": "Melemahkan musuh aur memberi damage berkelanjutan."
+  },
+  {
+    "nama": "Frost",
+    "anomali": "Frostbite",
+    "info": "Atribut es sirf jo menumpuk efek Frostbite."
+  }
+]

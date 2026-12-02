@@ -1,0 +1,177 @@
+[
+  {
+    "nama": "Blade of Despair",
+    "tipe": "Attack",
+    "info": "Damage fisik bohat besar, cocok ke liye build akhir."
+  },
+  {
+    "nama": "Demon Hunter Sword",
+    "tipe": "Attack",
+    "info": "Add kar raha damage dasar aur damage persentase HP musuh."
+  },
+  {
+    "nama": "Blade of the Heptaseas",
+    "tipe": "Attack",
+    "info": "Add kar raha damage fisik aur memberi cadangan serangan."
+  },
+  {
+    "nama": "Windtalker",
+    "tipe": "Attack",
+    "info": "Add kar raha kecepatan serang aur efek kilat par serangan dasar."
+  },
+  {
+    "nama": "Berserker's Fury",
+    "tipe": "Attack",
+    "info": "Add kar raha crit aur damage fisik."
+  },
+  {
+    "nama": "Golden Staff",
+    "tipe": "Attack",
+    "info": "Add kar raha kecepatan serang aur menghancurkan HP musuh."
+  },
+  {
+    "nama": "Endless Battle",
+    "tipe": "Attack",
+    "info": "Add kar raha damage aur lifesteal, cocok ke liye fighter."
+  },
+  {
+    "nama": "Haas's Claws",
+    "tipe": "Attack",
+    "info": "Lifesteal ke liye jangka panjang."
+  },
+  {
+    "nama": "Malefic Roar",
+    "tipe": "Attack",
+    "info": "Add kar raha penetrasi armor ke liye melawan tank."
+  },
+  {
+    "nama": "Scarlet Phantom",
+    "tipe": "Attack",
+    "info": "Add kar raha kecepatan serang aur crit."
+  },
+  {
+    "nama": "Corrosion Scythe",
+    "tipe": "Attack",
+    "info": "Add kar raha kecepatan serang aur efek perlambatan."
+  },
+  {
+    "nama": "Lightning Truncheon",
+    "tipe": "Magic",
+    "info": "Add kar raha damage sihir aur burst berantai."
+  },
+  {
+    "nama": "Holy Crystal",
+    "tipe": "Magic",
+    "info": "Add kar raha damage sihir besar."
+  },
+  {
+    "nama": "Divine Glaive",
+    "tipe": "Magic",
+    "info": "Add kar raha penetrasi sihir ke liye melawan tank."
+  },
+  {
+    "nama": "Genius Wand",
+    "tipe": "Magic",
+    "info": "Mengurangi resistensi sihir musuh."
+  },
+  {
+    "nama": "Glowing Wand",
+    "tipe": "Magic",
+    "info": "Memberi damage berkelanjutan (burn) par musuh."
+  },
+  {
+    "nama": "Clock of Destiny",
+    "tipe": "Magic",
+    "info": "Add kar raha mana aur HP, stat bertambah seiring waqt."
+  },
+  {
+    "nama": "Concentrated Energy",
+    "tipe": "Magic",
+    "info": "Add kar raha damage sihir aur HP."
+  },
+  {
+    "nama": "Blood Wings",
+    "tipe": "Magic",
+    "info": "Add kar raha damage aur shield waqt HP rendah."
+  },
+  {
+    "nama": "Immortality",
+    "tipe": "Defense",
+    "info": "Hidup wapis baad mati ke sath HP sebagian."
+  },
+  {
+    "nama": "Athena's Shield",
+    "tipe": "Defense",
+    "info": "Add kar raha resistensi sihir aur shield waqt menerima damage sihir."
+  },
+  {
+    "nama": "Antique Cuirass",
+    "tipe": "Defense",
+    "info": "Add kar raha armor aur mengurangi serangan dasar musuh."
+  },
+  {
+    "nama": "Brute Force Breastplate",
+    "tipe": "Defense",
+    "info": "Add kar raha armor aur HP serta memberi damage balik."
+  },
+  {
+    "nama": "Radiant Armor",
+    "tipe": "Defense",
+    "info": "Add kar raha resistensi sihir aur menembus damage sihir."
+  },
+  {
+    "nama": "Twilight Armor",
+    "tipe": "Defense",
+    "info": "Mengurangi damage berlebih se serangan fatal."
+  },
+  {
+    "nama": "Oracle",
+    "tipe": "Defense",
+    "info": "Add kar raha efek heal aur shield ke liye tim."
+  },
+  {
+    "nama": "Dominance Ice",
+    "tipe": "Defense",
+    "info": "Mengurangi kecepatan serang musuh di sekitar."
+  },
+  {
+    "nama": "Cursed Helmet",
+    "tipe": "Defense",
+    "info": "Memberi damage area sihir aur HP."
+  },
+  {
+    "nama": "Guardian Helmet",
+    "tipe": "Defense",
+    "info": "Add kar raha HP aur regenerasi HP."
+  },
+  {
+    "nama": "Rapid Boots",
+    "tipe": "Movement",
+    "info": "Sepatu kecepatan gerak dasar."
+  },
+  {
+    "nama": "Tough Boots",
+    "tipe": "Movement",
+    "info": "Mengurangi lamanya crowd control."
+  },
+  {
+    "nama": "Magic Shoes",
+    "tipe": "Movement",
+    "info": "Mengurangi cooldown skill ke liye mage aur support."
+  },
+  {
+    "nama": "Arcane Boots",
+    "tipe": "Movement",
+    "info": "Add kar raha penetrasi sihir."
+  },
+  {
+    "nama": "Warrior Boots",
+    "tipe": "Movement",
+    "info": "Add kar raha armor ke liye tank aur fighter."
+  },
+  {
+    "nama": "Demon Shoes",
+    "tipe": "Movement",
+    "info": "Add kar raha mana aur sihir."
+  }
+]

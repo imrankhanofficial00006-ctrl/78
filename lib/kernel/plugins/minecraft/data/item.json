@@ -1,0 +1,110 @@
+[
+  {
+    "nama": "Diamond",
+    "info": "Mila ke sath menambang diamond ore di kedalaman rendah. Istemal hota hai ke liye alat, armor, aur enchanting table."
+  },
+  {
+    "nama": "Netherite Ingot",
+    "info": "Banaya gaya se 4 netherite scrap aur 4 gold ingot. Upgrade se alat/armor diamond di smithing table."
+  },
+  {
+    "nama": "Netherite Scrap",
+    "info": "Dilebur se ancient debris jo mila di Nether."
+  },
+  {
+    "nama": "Ancient Debris",
+    "info": "Ditambang di Nether par kedalaman rendah ke sath pickaxe diamond ya zyada."
+  },
+  {
+    "nama": "Emerald",
+    "info": "Mila di biome gunung aur se dagang ke sath villager."
+  },
+  {
+    "nama": "Gold Ingot",
+    "info": "Nateeja melebur gold ore ya raw gold. Istemal hota hai ke liye golden apple aur perdagangan piglin."
+  },
+  {
+    "nama": "Iron Ingot",
+    "info": "Nateeja melebur iron ore ya raw iron. Bahan bunyadi alat aur armor."
+  },
+  {
+    "nama": "Coal",
+    "info": "Diambil se coal ore, istemal hota hai ke liye bahan bakar aur torch."
+  },
+  {
+    "nama": "Redstone",
+    "info": "Bahan sirkuit, didapat se redstone ore. Istemal hota hai bhi ke liye ramuan aur piston."
+  },
+  {
+    "nama": "Lapis Lazuli",
+    "info": "Istemal hota hai ke liye enchanting aur pewarna biru."
+  },
+  {
+    "nama": "Obsidian",
+    "info": "Terbentuk waqt lava bertemu air. Istemal hota hai ke liye portal Nether aur enchanting table. Butuh pickaxe diamond."
+  },
+  {
+    "nama": "Ender Pearl",
+    "info": "Dijatuhkan enderman. Istemal hota hai ke liye teleportasi singkat aur bahan eye of ender."
+  },
+  {
+    "nama": "Eye of Ender",
+    "info": "Banaya gaya se ender pearl aur blaze powder. Istemal hota hai ke liye talash kar raha stronghold aur mengaktifkan portal End."
+  },
+  {
+    "nama": "Blaze Rod",
+    "info": "Dijatuhkan blaze di Nether. Istemal hota hai ke liye brewing stand aur blaze powder."
+  },
+  {
+    "nama": "Nether Star",
+    "info": "Dijatuhkan oleh Wither. Istemal hota hai ke liye bana raha beacon."
+  },
+  {
+    "nama": "Elytra",
+    "info": "Mila di End Ship. Sakta hai istemal hota hai ke liye terbang di udara bersama roket kembang api."
+  },
+  {
+    "nama": "Totem of Undying",
+    "info": "Dijatuhkan evoker. Menyelamatkan pemain se kematian agar dipegang."
+  },
+  {
+    "nama": "Trident",
+    "info": "Dijatuhkan drowned. Senjata lempar jo sakta hai di-enchant."
+  },
+  {
+    "nama": "Heart of the Sea",
+    "info": "Mila di harta karun terkubur. Istemal hota hai ke liye bana raha Conduit."
+  },
+  {
+    "nama": "Shulker Shell",
+    "info": "Dijatuhkan shulker di End City. Istemal hota hai ke liye bana raha shulker box."
+  },
+  {
+    "nama": "Dragon Egg",
+    "info": "Muncul baad Ender Dragon haar gaye pertama kali. Nahi sakta hai banaya gaya."
+  },
+  {
+    "nama": "Slime Ball",
+    "info": "Dijatuhkan slime. Istemal hota hai ke liye sticky piston aur lead."
+  },
+  {
+    "nama": "Gunpowder",
+    "info": "Dijatuhkan creeper aur witch. Istemal hota hai ke liye TNT aur kembang api."
+  },
+  {
+    "nama": "Ghast Tear",
+    "info": "Dijatuhkan ghast. Istemal hota hai ke liye ramuan regeneration."
+  },
+  {
+    "nama": "Honey Bottle",
+    "info": "Diambil se sarang lebah ke sath botol kaca. Menyembuhkan keracunan."
+  },
+  {
+    "nama": "Amethyst Shard",
+    "info": "Didapat se amethyst geode. Istemal hota hai ke liye teropong aur blok dekoratif."
+  },
+  {
+    "nama": "Echo Shard",
+    "info": "Mila di Ancient City. Istemal hota hai ke liye bana raha Recovery Compass."
+  }
+]

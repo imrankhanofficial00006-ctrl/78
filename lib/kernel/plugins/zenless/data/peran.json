@@ -1,0 +1,26 @@
+[
+  {
+    "nama": "Attack",
+    "info": "Penghasil damage bunyadi di tim."
+  },
+  {
+    "nama": "Stun",
+    "info": "Mengumpulkan gauge stun musuh agar tim sakta hai menyerang ke sath damage zyada besar."
+  },
+  {
+    "nama": "Anomaly",
+    "info": "Memicu aur menumpuk efek anomali elemen par musuh."
+  },
+  {
+    "nama": "Support",
+    "info": "Memberi buff aur membantu tim bertahan ya menyerang zyada kuat."
+  },
+  {
+    "nama": "Defense",
+    "info": "Menjaga tim aur menahan serangan, bhi sakta hai menyerap damage."
+  },
+  {
+    "nama": "Rupture",
+    "info": "Fokus par damage besar berdasarkan HP, nahi hai serangan dasar."
+  }
+]

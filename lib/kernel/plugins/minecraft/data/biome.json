@@ -1,0 +1,82 @@
+[
+  {
+    "nama": "Plains",
+    "info": "Dataran luas, tempat desa sering muncul. Cocok ke liye pertanian aur pemula."
+  },
+  {
+    "nama": "Forest",
+    "info": "Banyak pohon ek aur birch, serigala kadang muncul."
+  },
+  {
+    "nama": "Desert",
+    "info": "Gurun berpasir ke sath kaktus, desert temple, aur desa."
+  },
+  {
+    "nama": "Jungle",
+    "info": "Pohon bohat tinggi, jungle temple, aur ocelot ya panda."
+  },
+  {
+    "nama": "Savanna",
+    "info": "Dataran kering ke sath pohon acacia aur kuda."
+  },
+  {
+    "nama": "Taiga",
+    "info": "Hutan cemara ke sath serigala aur rubah. Maujood hai versi bersalju."
+  },
+  {
+    "nama": "Snowy Plains",
+    "info": "Dataran bersalju, maujood hai igloo aur kelinci putih."
+  },
+  {
+    "nama": "Swamp",
+    "info": "Rawa ke sath lily pad, witch hut, aur slime par malam din."
+  },
+  {
+    "nama": "Mushroom Fields",
+    "info": "Pulau jamur langka baghair mob hostile. Tempat mooshroom."
+  },
+  {
+    "nama": "Ocean",
+    "info": "Laut mein aur dangkal, maujood hai Ocean Monument, shipwreck, aur reruntuhan."
+  },
+  {
+    "nama": "Badlands",
+    "info": "Dataran tanah liat berwarna ke sath banyak emas aur mineshaft."
+  },
+  {
+    "nama": "Dark Forest",
+    "info": "Hutan lebat ke sath Woodland Mansion aur jamur raksasa."
+  },
+  {
+    "nama": "Cherry Grove",
+    "info": "Biome gunung ke sath pohon sakura merah muda."
+  },
+  {
+    "nama": "Deep Dark",
+    "info": "Biome gua mein ke sath Ancient City aur Warden."
+  },
+  {
+    "nama": "Nether Wastes",
+    "info": "Biome Nether klasik berisi lautan lava aur netherrack."
+  },
+  {
+    "nama": "Crimson Forest",
+    "info": "Hutan Nether merah ke sath hoglin aur piglin."
+  },
+  {
+    "nama": "Warped Forest",
+    "info": "Hutan Nether biru ke sath enderman aur warped fungus."
+  },
+  {
+    "nama": "Soul Sand Valley",
+    "info": "Lembah soul sand ke sath skeleton aur ghast."
+  },
+  {
+    "nama": "Basalt Deltas",
+    "info": "Dataran basalt aur magma cube di Nether."
+  },
+  {
+    "nama": "The End",
+    "info": "Dimensi tempat Ender Dragon, End City, aur End Ship."
+  }
+]

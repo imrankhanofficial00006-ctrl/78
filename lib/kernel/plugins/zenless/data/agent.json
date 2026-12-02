@@ -1,0 +1,247 @@
+[
+  {
+    "nama": "Anby Demara",
+    "atribut": "Electric",
+    "peran": "Stun",
+    "rank": "A",
+    "info": "Mengumpulkan gauge stun musuh agar tim sakta hai menyerang ke sath damage zyada besar."
+  },
+  {
+    "nama": "Nicole Demara",
+    "atribut": "Ether",
+    "peran": "Support",
+    "rank": "A",
+    "info": "Memberi buff aur membantu tim bertahan ya menyerang zyada kuat."
+  },
+  {
+    "nama": "Billy Kid",
+    "atribut": "Physical",
+    "peran": "Attack",
+    "rank": "A",
+    "info": "Penghasil damage bunyadi di tim."
+  },
+  {
+    "nama": "Nekomata",
+    "atribut": "Physical",
+    "peran": "Attack",
+    "rank": "S",
+    "info": "Penghasil damage bunyadi di tim."
+  },
+  {
+    "nama": "Soldier 11",
+    "atribut": "Fire",
+    "peran": "Attack",
+    "rank": "S",
+    "info": "Penghasil damage bunyadi di tim."
+  },
+  {
+    "nama": "Corin Wickes",
+    "atribut": "Physical",
+    "peran": "Attack",
+    "rank": "A",
+    "info": "Penghasil damage bunyadi di tim."
+  },
+  {
+    "nama": "Ellen Joe",
+    "atribut": "Ice",
+    "peran": "Attack",
+    "rank": "S",
+    "info": "Penghasil damage bunyadi di tim."
+  },
+  {
+    "nama": "Lycaon",
+    "atribut": "Ice",
+    "peran": "Stun",
+    "rank": "S",
+    "info": "Mengumpulkan gauge stun musuh agar tim sakta hai menyerang ke sath damage zyada besar."
+  },
+  {
+    "nama": "Grace Howard",
+    "atribut": "Electric",
+    "peran": "Anomaly",
+    "rank": "S",
+    "info": "Memicu aur menumpuk efek anomali elemen par musuh."
+  },
+  {
+    "nama": "Koleda Belobog",
+    "atribut": "Fire",
+    "peran": "Stun",
+    "rank": "A",
+    "info": "Mengumpulkan gauge stun musuh agar tim sakta hai menyerang ke sath damage zyada besar."
+  },
+  {
+    "nama": "Ben Bigger",
+    "atribut": "Fire",
+    "peran": "Defense",
+    "rank": "A",
+    "info": "Menjaga tim aur menahan serangan, bhi sakta hai menyerap damage."
+  },
+  {
+    "nama": "Anton Ivanov",
+    "atribut": "Electric",
+    "peran": "Attack",
+    "rank": "A",
+    "info": "Penghasil damage bunyadi di tim."
+  },
+  {
+    "nama": "Soukaku",
+    "atribut": "Ice",
+    "peran": "Support",
+    "rank": "S",
+    "info": "Memberi buff aur membantu tim bertahan ya menyerang zyada kuat."
+  },
+  {
+    "nama": "Lucy",
+    "atribut": "Fire",
+    "peran": "Support",
+    "rank": "A",
+    "info": "Memberi buff aur membantu tim bertahan ya menyerang zyada kuat."
+  },
+  {
+    "nama": "Piper Wheel",
+    "atribut": "Physical",
+    "peran": "Anomaly",
+    "rank": "A",
+    "info": "Memicu aur menumpuk efek anomali elemen par musuh."
+  },
+  {
+    "nama": "Zhu Yuan",
+    "atribut": "Ether",
+    "peran": "Attack",
+    "rank": "S",
+    "info": "Penghasil damage bunyadi di tim."
+  },
+  {
+    "nama": "Qingyi",
+    "atribut": "Electric",
+    "peran": "Stun",
+    "rank": "S",
+    "info": "Mengumpulkan gauge stun musuh agar tim sakta hai menyerang ke sath damage zyada besar."
+  },
+  {
+    "nama": "Jane Doe",
+    "atribut": "Physical",
+    "peran": "Anomaly",
+    "rank": "S",
+    "info": "Memicu aur menumpuk efek anomali elemen par musuh."
+  },
+  {
+    "nama": "Seth Lowell",
+    "atribut": "Electric",
+    "peran": "Defense",
+    "rank": "A",
+    "info": "Menjaga tim aur menahan serangan, bhi sakta hai menyerap damage."
+  },
+  {
+    "nama": "Burnice White",
+    "atribut": "Fire",
+    "peran": "Anomaly",
+    "rank": "S",
+    "info": "Memicu aur menumpuk efek anomali elemen par musuh."
+  },
+  {
+    "nama": "Caesar King",
+    "atribut": "Physical",
+    "peran": "Defense",
+    "rank": "S",
+    "info": "Menjaga tim aur menahan serangan, bhi sakta hai menyerap damage."
+  },
+  {
+    "nama": "Lighter",
+    "atribut": "Fire",
+    "peran": "Stun",
+    "rank": "S",
+    "info": "Mengumpulkan gauge stun musuh agar tim sakta hai menyerang ke sath damage zyada besar."
+  },
+  {
+    "nama": "Miyabi",
+    "atribut": "Frost",
+    "peran": "Anomaly",
+    "rank": "S",
+    "info": "Memicu aur menumpuk efek anomali elemen par musuh."
+  },
+  {
+    "nama": "Harumasa",
+    "atribut": "Electric",
+    "peran": "Attack",
+    "rank": "S",
+    "info": "Penghasil damage bunyadi di tim."
+  },
+  {
+    "nama": "Astra Yao",
+    "atribut": "Ether",
+    "peran": "Support",
+    "rank": "S",
+    "info": "Memberi buff aur membantu tim bertahan ya menyerang zyada kuat."
+  },
+  {
+    "nama": "Evelyn Chevalier",
+    "atribut": "Fire",
+    "peran": "Attack",
+    "rank": "S",
+    "info": "Penghasil damage bunyadi di tim."
+  },
+  {
+    "nama": "Vivian Banshee",
+    "atribut": "Ether",
+    "peran": "Anomaly",
+    "rank": "S",
+    "info": "Memicu aur menumpuk efek anomali elemen par musuh."
+  },
+  {
+    "nama": "Hugo Vlad",
+    "atribut": "Ice",
+    "peran": "Attack",
+    "rank": "S",
+    "info": "Penghasil damage bunyadi di tim."
+  },
+  {
+    "nama": "Yixuan",
+    "atribut": "Auric Ink",
+    "peran": "Rupture",
+    "rank": "S",
+    "info": "Fokus par damage besar berdasarkan HP, nahi hai serangan dasar."
+  },
+  {
+    "nama": "Trigger",
+    "atribut": "Electric",
+    "peran": "Stun",
+    "rank": "S",
+    "info": "Mengumpulkan gauge stun musuh agar tim sakta hai menyerang ke sath damage zyada besar."
+  },
+  {
+    "nama": "Pulchra Fellini",
+    "atribut": "Physical",
+    "peran": "Stun",
+    "rank": "A",
+    "info": "Mengumpulkan gauge stun musuh agar tim sakta hai menyerang ke sath damage zyada besar."
+  },
+  {
+    "nama": "Pan Yinhu",
+    "atribut": "Physical",
+    "peran": "Defense",
+    "rank": "A",
+    "info": "Menjaga tim aur menahan serangan, bhi sakta hai menyerap damage."
+  },
+  {
+    "nama": "Ju Fufu",
+    "atribut": "Fire",
+    "peran": "Stun",
+    "rank": "S",
+    "info": "Mengumpulkan gauge stun musuh agar tim sakta hai menyerang ke sath damage zyada besar."
+  },
+  {
+    "nama": "Yanagi",
+    "atribut": "Electric",
+    "peran": "Anomaly",
+    "rank": "S",
+    "info": "Memicu aur menumpuk efek anomali elemen par musuh."
+  },
+  {
+    "nama": "Alice Thymefield",
+    "atribut": "Physical",
+    "peran": "Anomaly",
+    "rank": "S",
+    "info": "Memicu aur menumpuk efek anomali elemen par musuh."
+  }
+]
